@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/seunghunchoi-dev/camera-mute-ttalkkagi/releases/latest/download/CameraMuteTtalkkagi.apk"><b>APK 다운로드</b></a>
-  · <a href="https://github.com/seunghunchoi-dev/camera-mute-ttalkkagi/releases/download/v2.2.1-docs.1/CameraMuteTtalkkagi-Manual.pdf">PDF 설명서</a>
+  · <a href="https://github.com/seunghunchoi-dev/camera-mute-ttalkkagi/releases/download/v2.2.1-docs.2/CameraMuteTtalkkagi-Manual.pdf">PDF 설명서</a>
 </p>
 
 Android 11 이상 삼성 갤럭시와 Wi-Fi 연결이 필요합니다. 처음 한 번 페어링한 뒤, 셔터음을 바꿀 때 무선 디버깅을 켜세요.
