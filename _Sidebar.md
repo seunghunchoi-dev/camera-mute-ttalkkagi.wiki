@@ -6,4 +6,4 @@
 - [[3. 무음 적용과 빠른 설정|3-사용법]]
 - [[4. 업데이트와 문제 해결|4-마무리와-문제-해결]]
 
-[최신 APK](https://github.com/seunghunchoi-dev/camera-mute-ttalkkagi/releases/latest) · [PDF 설명서](https://github.com/seunghunchoi-dev/camera-mute-ttalkkagi/releases/download/v2.2.1/CameraMuteTtalkkagi-Manual.pdf)
+[최신 APK](https://github.com/seunghunchoi-dev/camera-mute-ttalkkagi/releases/latest) · [PDF 설명서](https://github.com/seunghunchoi-dev/camera-mute-ttalkkagi/releases/download/v2.2.1-docs.1/CameraMuteTtalkkagi-Manual.pdf)
